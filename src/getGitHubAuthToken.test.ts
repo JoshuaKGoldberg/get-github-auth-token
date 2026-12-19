@@ -50,14 +50,14 @@ describe(getGitHubAuthToken, () => {
 		expect(mockExec).not.toHaveBeenCalled();
 	});
 
-	it("returns the token when gh auth token prints a token", async () => {
-		const stdout = "gho_abc123";
+	it("returns the token without its trailing newline when gh auth token prints a token", async () => {
+		const token = "gho_abc123";
 
-		mockExec.mockResolvedValue({ stdout });
+		mockExec.mockResolvedValue({ stdout: `${token}\n` });
 
 		const actual = await getGitHubAuthToken();
 
-		expect(actual).toEqual({ succeeded: true, token: stdout });
+		expect(actual).toEqual({ succeeded: true, token });
 	});
 
 	it("returns the gh error when gh auth token and gh resolve with errors", async () => {
