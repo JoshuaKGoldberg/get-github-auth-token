@@ -18,7 +18,7 @@ export async function getGitHubAuthToken(): Promise<GitHubAuthToken> {
 	);
 
 	if (token.stdout) {
-		return { succeeded: true, token: token.stdout };
+		return { succeeded: true, token: token.stdout.trim() };
 	}
 
 	const help = await exec("gh").catch((error: unknown) => ({
