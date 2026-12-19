@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.2.2](https://github.com/JoshuaKGoldberg/get-github-auth-token/compare/0.2.1...0.2.2) (2026-12-19)
+
+### Bug Fixes
+
+- trim the token from gh auth token ([#918](https://github.com/JoshuaKGoldberg/get-github-auth-token/issues/918)) ([f0ec924](https://github.com/JoshuaKGoldberg/get-github-auth-token/commit/f0ec9240cdbbe318187d2e50d260f3ea22415a3d)), closes [#917](https://github.com/JoshuaKGoldberg/get-github-auth-token/issues/917)
+
 ## [0.2.1](https://github.com/JoshuaKGoldberg/get-github-auth-token/compare/0.2.0...0.2.1) (2026-11-24)
 
 ### Bug Fixes
